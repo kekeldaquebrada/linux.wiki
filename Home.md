@@ -10,7 +10,7 @@ CP - Comando utilizados para copiar arquivos
 Exemplo: cp nomedoarquivo.txt /home/username/Documents
 
 * Exibir arquivos:
-IS - Comando usado para mostrar os arquivos presentes em uma pasta.
+lS - Comando usado para mostrar os arquivos presentes em uma pasta.
 Exemplo: ls -R vai listar todos os arquivos nos subdiretórios.
          ls -a vai mostrar todos os arquivos ocultos.
          ls -lh vai listar todos os tamanhos de arquivos em formatos fáceis, como MB, GB ou TB. 
@@ -37,6 +37,12 @@ Exemplos:$ cd ~ retornará ao diretório de entrada (diretório home do usuário
          $ cd .. sobe um diretório.
 * Sair:
 CD - Comando usado para sair de uma pasta, ele é bastante parecido com o de entrar, porem o de sair nao utiliza aspas no CD.
-Exemplo: CD 
+Exemplo: CD ..
+
 * Criar arquivo 
-Cat
+Cat > nome do arquivo.txt- Comando usado para criar um novo arquivo dentro de uma pasta.
+Exemplo: cat > arquivotext.txt
+
+* Exibir conteudo do arquivo:
+cat - comando usado para exibir o conteudo que esta dentro do arquivo dentro da pasta
+Exemplo: cat arquivotext.txt
