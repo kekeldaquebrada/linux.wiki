@@ -38,3 +38,5 @@ Exemplos:$ cd ~ retornará ao diretório de entrada (diretório home do usuário
 * Sair:
 CD - Comando usado para sair de uma pasta, ele é bastante parecido com o de entrar, porem o de sair nao utiliza aspas no CD.
 Exemplo: CD 
+* Criar arquivo 
+Cat
